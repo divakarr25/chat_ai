@@ -1,0 +1,4 @@
+OpenAI error: Client error: `POST https://api.openai.com/v1/chat/completions` resulted in a `429 Too Many Requests` response:
+{
+    "error": {
+        "message": "You exceeded your current quota, please check your plan and billing details. For mo (truncated...)
